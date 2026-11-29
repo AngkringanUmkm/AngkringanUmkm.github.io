@@ -2,7 +2,7 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <meta name="theme-color" content="#92400e" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <title>Kasir Angkringan UMKM</title>
@@ -15,9 +15,20 @@
           history.replaceState(null, '', redirect);
         }
       })();
+      // Disable right-click & common inspect shortcuts
+      document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      document.addEventListener('keydown', function (e) {
+        if (
+          e.key === 'F12' ||
+          ((e.ctrlKey || e.metaKey) && e.shiftKey && ['I', 'J', 'C', 'i', 'j', 'c'].indexOf(e.key) !== -1) ||
+          ((e.ctrlKey || e.metaKey) && (e.key === 'u' || e.key === 'U'))
+        ) {
+          e.preventDefault();
+        }
+      });
     </script>
-    <script type="module" crossorigin src="/assets/index-hakVLHSq.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-eEXI-wki.css">
+    <script type="module" crossorigin src="/assets/index-DZ5tQCi5.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-6YayLtYG.css">
   <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
   <body>
     <div id="app"></div>
