@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="#1c1917" stroke="#d97706" stroke-width="28"/>
+  <!-- Shield outline -->
+  <path d="M256 84L126 138v104c0 92 55 170 130 198 75-28 130-106 130-198V138L256 84z" fill="#d97706" fill-opacity="0.18" stroke="#f59e0b" stroke-width="20" stroke-linejoin="round"/>
+  <!-- Crown / Admin emblem inside shield -->
+  <path d="M178 292h156l14-88-52 38-40-62-40 62-52-38 14 88z" fill="#fef3c7" stroke="#f59e0b" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="182" y="314" width="148" height="24" rx="12" fill="#f59e0b"/>
+</svg>

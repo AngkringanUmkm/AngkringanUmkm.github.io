@@ -19,6 +19,27 @@
           sessionStorage.removeItem('spa_redirect');
           history.replaceState(null, '', redirect);
         }
+        var p = location.pathname.toLowerCase().replace(/\/+$/, '');
+        var h = location.hash.toLowerCase();
+        if (p.endsWith('/adminlogin') || h.indexOf('#/adminlogin') === 0) {
+          function applyAdminHead() {
+            document.title = 'Admin Angkringan UMKM';
+            var map = [
+              ['meta[name="theme-color"]', 'content', '#1c1917'],
+              ['meta[name="apple-mobile-web-app-title"]', 'content', 'Admin Angkringan'],
+              ['link[rel="apple-touch-icon"]', 'href', '/admin-apple-touch-icon.png'],
+              ['link[rel="icon"][type="image/svg+xml"]', 'href', '/admin-icon.svg'],
+              ['link[rel="icon"][type="image/png"]', 'href', '/admin-icon-192.png'],
+              ['link[rel="manifest"]', 'href', '/admin-manifest.webmanifest']
+            ];
+            for (var i = 0; i < map.length; i++) {
+              var el = document.querySelector(map[i][0]);
+              if (el) el.setAttribute(map[i][1], map[i][2]);
+            }
+          }
+          applyAdminHead();
+          document.addEventListener('DOMContentLoaded', applyAdminHead);
+        }
       })();
       // Disable right-click & common inspect shortcuts
       document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
@@ -32,8 +53,8 @@
         }
       });
     </script>
-    <script type="module" crossorigin src="/assets/index-DDNp5Liq.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CJD8lV_N.css">
+    <script type="module" crossorigin src="/assets/index-DbIL61Jr.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CWRgKD8x.css">
   <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
   <body>
     <div id="app"></div>
