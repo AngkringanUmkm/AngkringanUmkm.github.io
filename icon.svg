@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#92400e"/>
-  <text x="256" y="345" font-family="system-ui, sans-serif" font-size="280" font-weight="800" fill="#ffffff" text-anchor="middle">A</text>
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="#fffbeb" stroke="#78350f" stroke-width="28"/>
+  <!-- Steam -->
+  <path d="M188 172c-16-24 16-48 0-76" fill="none" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M248 162c-16-26 16-54 0-84" fill="none" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M308 172c-16-24 16-48 0-76" fill="none" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <!-- Cup body -->
+  <path d="M132 212h228v88c0 56-45 102-102 102h-24c-57 0-102-46-102-102v-88z" fill="#92400e" fill-opacity="0.16" stroke="#78350f" stroke-width="20" stroke-linejoin="round"/>
+  <!-- Cup handle -->
+  <path d="M360 238h28c24 0 44 20 44 44s-20 44-44 44h-28" fill="none" stroke="#78350f" stroke-width="20" stroke-linecap="round"/>
+  <!-- Saucer -->
+  <path d="M104 426h284" fill="none" stroke="#78350f" stroke-width="22" stroke-linecap="round"/>
 </svg>
